@@ -1,0 +1,62 @@
+{
+    "name": "datatables.net-columncontrol-bs6",
+    "description": "ColumnControl for DataTables with styling for [Bootstrap 6](https://getbootstrap.com/)",
+    "main": "./js/columnControl.bootstrap6.js",
+    "module": "./js/columnControl.bootstrap6.mjs",
+    "style": "./css/columnControl.bootstrap6.css",
+    "types": "./types/columnControl.bootstrap6.d.ts",
+    "version": "2.1.3",
+    "files": [
+        "js",
+        "css",
+        "types"
+    ],
+    "keywords": [
+        "ColumnControl",
+        "search",
+        "filter",
+        "buttons",
+        "column visibility",
+        "Bootstrap",
+        "Bootstrap 6",
+        "Datatables",
+        "table",
+        "filter",
+        "sort"
+    ],
+    "dependencies": {
+        "datatables.net-columncontrol": "2.1.3",
+        "datatables.net-bs6": "^3.1"
+    },
+    "author": {
+        "name": "SpryMedia Ltd",
+        "url": "http://datatables.net"
+    },
+    "homepage": "https://datatables.net",
+    "bugs": "https://datatables.net/forums",
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/DataTables/ColumnControl.git"
+    },
+    "exports": {
+        ".": {
+            "types": "./types/columnControl.bootstrap6.d.ts",
+            "style": "./css/columnControl.bootstrap6.css",
+            "import": "./js/columnControl.bootstrap6.mjs",
+            "require": "./js/columnControl.bootstrap6.js",
+            "default": "./js/columnControl.bootstrap6.mjs"
+        },
+        "./js/*": "./js/*",
+        "./css": {
+            "types": "./types/css.d.ts",
+            "default": "./css/columnControl.bootstrap6.css"
+        },
+        "./css/*": {
+            "types": "./types/css.d.ts",
+            "default": "./css/*"
+        },
+        "./package.json": "./package.json"
+    },
+    "sideEffects": true
+}
