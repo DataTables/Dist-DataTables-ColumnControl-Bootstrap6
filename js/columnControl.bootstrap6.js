@@ -1,11 +1,11 @@
-/*! ColumnControl Bootstrap 5 styling 2.1.3 for DataTables
+/*! ColumnControl Bootstrap 6 styling 2.1.3 for DataTables
  * Copyright (c) SpryMedia Ltd - datatables.net/license
  */
 
 (function(factory){
 	if (typeof define === 'function' && define.amd) {
 		// AMD
-		define(['datatables.net-bs6', 'datatables.net-columncontrol'], function (dt) {
+		define(['datatables.net-bs', 'datatables.net-columncontrol'], function (dt) {
 			return factory(window, document, dt);
 		});
 	}
@@ -20,7 +20,7 @@
 				
 				var DataTable = root.DataTable ?
 					root.DataTable :
-					require('datatables.net-bs6')(root);
+					require('datatables.net-bs')(root);
 
 				if (! root.DataTable.ColumnControl) {
 					require('datatables.net-columncontrol')(root);
@@ -32,7 +32,7 @@
 		else {
 			var DataTable = window.DataTable ?
 				window.DataTable :
-				require('datatables.net-bs6');
+				require('datatables.net-bs');
 
 			if (! window.DataTable.ColumnControl) {
 				require('datatables.net-columncontrol');
@@ -52,7 +52,7 @@
 
 DataTable.ColumnControl.content.dropdown.classes.container = [
 	'dtcc-dropdown',
-	'dropdown-menu',
+	'menu',
 	'show'
 ];
 
@@ -62,7 +62,7 @@ DataTable.ColumnControl.CheckList.classes.input = [
 	'form-control-sm'
 ];
 DataTable.ColumnControl.SearchInput.classes.input = ['form-control', 'form-control-sm'];
-DataTable.ColumnControl.SearchInput.classes.select = ['form-select', 'form-select-sm'];
+DataTable.ColumnControl.SearchInput.classes.select = ['form-control', 'form-control-sm'];
 
 
 return DataTable;
